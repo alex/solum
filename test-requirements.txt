@@ -10,7 +10,7 @@ sphinx>=1.1.2,<1.2
 oslo.sphinx
 sphinxcontrib-pecanwsme>=0.6
 sphinxcontrib-httpdomain
-docutils==0.9.1
+docutils==0.23.1
 stevedore>=0.14
 testrepository>=0.0.18
 testscenarios>=0.4
